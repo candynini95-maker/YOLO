@@ -22,3 +22,7 @@
 <img width="772" height="500" alt="image" src="https://github.com/user-attachments/assets/5b97cecb-970f-4dbf-b783-ba96583ae4f9" />
 
 <img width="724" height="502" alt="image" src="https://github.com/user-attachments/assets/88c26a71-c49a-4bf9-81fb-8f4630f16121" />
+
+## YOLO 模型使用 Demo
+
+<img width="343" height="350" alt="image" src="https://github.com/user-attachments/assets/5edc5b41-3402-4cdb-8ece-0a26b26db4b8" />
