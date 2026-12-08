@@ -19,4 +19,6 @@
 
 本專題開發之 AI 視覺系統於高強度實戰環境中完成效能驗證，成功克服強光反光與局部遮擋干擾，並獲頒競賽獎狀與完賽證明：
 
-*(請在此行下方按 Enter，貼上你的「獎狀」與「參賽證明」截圖)*
+<img width="772" height="500" alt="image" src="https://github.com/user-attachments/assets/5b97cecb-970f-4dbf-b783-ba96583ae4f9" />
+
+<img width="724" height="502" alt="image" src="https://github.com/user-attachments/assets/88c26a71-c49a-4bf9-81fb-8f4630f16121" />
